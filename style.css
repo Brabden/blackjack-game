@@ -1,0 +1,27 @@
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: slategrey;
+      color: white;
+      padding: 25px;
+    }
+
+    #game {
+      margin-top: 25px;
+    }
+
+    .hand {
+      margin: 12px;
+    }
+
+    button {
+      margin: 12px;
+      padding: 12px 25px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    #status {
+      font-size: 20px;
+      margin-top: 25px;
+    }
